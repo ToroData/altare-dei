@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://torodata.github.io/altare-dei/sitemap.xml

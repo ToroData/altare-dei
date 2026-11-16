@@ -1,0 +1,28 @@
+{
+ "name": "Misas Tradicionales BCN",
+ "short_name": "Misas BCN",
+ "description": "Horarios de la Misa tradicional en latín en Barcelona: Sants, Vallcarca y Laforja.",
+ "categories": [
+  "lifestyle",
+  "education"
+ ],
+ "lang": "es",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f7f5f1",
+ "theme_color": "#f7f5f1",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
